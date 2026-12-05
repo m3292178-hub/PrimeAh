@@ -1,0 +1,9 @@
+name: AnarchyAH
+version: 1.0
+main: anarchy.ah.AhPlugin
+api-version: "1.21"
+commands:
+  ah:
+    description: Auction house
+    usage: /ah | /ah sell <price> | /ah collect
+    aliases: [auction]

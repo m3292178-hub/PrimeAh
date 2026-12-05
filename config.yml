@@ -1,0 +1,8 @@
+# Валюта катары колдонулуучу буюм (мисалы: DIAMOND, EMERALD, NETHERITE_INGOT)
+currency: DIAMOND
+# Лот канча саат турат
+listing-hours: 48
+# Бир оюнчуга максималдуу лот саны
+max-listings: 5
+# Максималдуу баа
+max-price: 100000
